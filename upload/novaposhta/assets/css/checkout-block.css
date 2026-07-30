@@ -1,0 +1,56 @@
+.np-block-fields {
+    border-top: 1px solid currentColor;
+    margin-top: 1rem;
+    padding-top: 1rem;
+}
+
+.np-block-fields h3 {
+    font-size: 1.1em;
+    margin: 0 0 1rem;
+}
+
+.np-block-field {
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.np-block-field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: .35rem;
+}
+
+.np-block-field input {
+    box-sizing: border-box;
+    min-height: 48px;
+    padding: .75rem;
+    width: 100%;
+}
+
+.np-block-suggestions {
+    background: #fff;
+    border: 1px solid #767676;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .15);
+    left: 0;
+    list-style: none;
+    margin: 0;
+    max-height: 240px;
+    overflow-y: auto;
+    padding: 0;
+    position: absolute;
+    right: 0;
+    z-index: 20;
+}
+
+.np-block-suggestions button {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    padding: .65rem .75rem;
+    text-align: left;
+    width: 100%;
+}
+
+.np-block-suggestions button:focus, .np-block-suggestions button:hover {
+    background: #f0f0f0;
+}

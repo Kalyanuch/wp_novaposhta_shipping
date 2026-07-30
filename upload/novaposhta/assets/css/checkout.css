@@ -1,0 +1,8 @@
+#novaposhta_checkout_fields {
+	clear: both;
+	margin-top: 1.5em;
+}
+
+#novaposhta_checkout_fields .select2-container {
+	width: 100% !important;
+}

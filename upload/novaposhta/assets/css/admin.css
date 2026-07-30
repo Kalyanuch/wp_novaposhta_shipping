@@ -1,0 +1,90 @@
+.np-admin-wrap {
+    max-width: 1100px;
+}
+
+.np-card, .np-directory-card, .np-cache-row {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, .04);
+    padding: 20px;
+}
+
+.np-card h2, .np-directory-card h3 {
+    margin-top: 0;
+}
+
+.np-section-title {
+    margin-top: 28px;
+}
+
+.np-directory-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    margin: 18px 0;
+}
+
+.np-record-count {
+    color: #50575e;
+    font-size: 14px;
+}
+
+.np-record-count span {
+    color: #1d2327;
+    display: block;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.np-last-result {
+    min-height: 64px;
+}
+
+.np-statistics {
+    color: #2271b1;
+    font-weight: 600;
+}
+
+.np-previous-error {
+    color: #b32d2e;
+}
+
+.np-progress {
+    align-items: center;
+    background: #f6f7f7;
+    border-left: 4px solid #72aee6;
+    display: flex;
+    margin: 14px 0;
+    min-height: 34px;
+    padding: 8px 12px;
+}
+
+.np-progress[hidden], .np-sync-notice[hidden] {
+    display: none;
+}
+
+.np-progress .spinner {
+    flex: 0 0 20px;
+    margin: 0 10px 0 0;
+}
+
+.np-cache-row {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 18px;
+}
+
+.np-cache-row p {
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .np-cache-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
